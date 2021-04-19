@@ -1,9 +1,9 @@
 # Dominando o Docker
 
 
-Lista as imagens locais existentes
+
 ```
-docker container ps -a
+Listar container em execução: docker container ps
 ```
 
 
